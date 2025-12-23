@@ -22,6 +22,7 @@ y_train = train_data['Potability']
 clf = RandomForestClassifier()
 clf.fit(X_train,y_train)
 
-pickle.dump(clf,open("model.pkl","wb"))
+pickle.dump(clf,open("models/model.pkl","wb"))
+
 
 
